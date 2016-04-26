@@ -42,7 +42,7 @@ container-folder/
 
 ## Usage
 
-Define the plugin-dependencies: [sync "0.4.0"]
+Define the plugin-dependencies: `[sync "0.4.0"]`
 
 Define `:ns-sync ["name.space.1" "name.space.2"]` in the project.clj of each.
 
