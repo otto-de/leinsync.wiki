@@ -1,8 +1,5 @@
 # Introduction
 
-[![Build Status](https://travis-ci.org/otto-de/leinsync.svg?branch=master)](https://travis-ci.org/otto-de/leinsync)
-[![Clojars Project](https://img.shields.io/clojars/v/sync.svg)](https://clojars.org/sync)
-
 Our system consists of a set of small micro services written in clojure.
 Although we have codes shared between our clojure projects, we have consciously decided against shared libraries.
 By doing in this way, we gained a greater flexibility to adjust/change our micro services.
@@ -44,6 +41,8 @@ container-folder/
 ```
 
 ## Usage
+
+Define the plugin-dependencies: [sync "0.4.0"]
 
 Define `:ns-sync ["name.space.1" "name.space.2"]` in the project.clj of each.
 
