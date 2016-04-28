@@ -1,5 +1,8 @@
 # Introduction
 
+[![Build Status](https://travis-ci.org/otto-de/leinsync.svg?branch=master)](https://travis-ci.org/otto-de/leinsync)
+[![Clojars Project](https://img.shields.io/clojars/v/sync.svg)](https://clojars.org/sync)
+
 Our system consists of a set of small micro services written in clojure.
 Although we have codes shared between our clojure projects, we have consciously decided against shared libraries.
 By doing in this way, we gained a greater flexibility to adjust/change our micro services.
@@ -42,8 +45,6 @@ container-folder/
 
 ## Usage
 
-Define the plugin-dependencies: `[sync "0.4.0"]`
-
 Define `:ns-sync ["name.space.1" "name.space.2"]` in the project.clj of each.
 
 * lein [options] sync "project-1,project-2,project-3"
@@ -51,9 +52,13 @@ Define `:ns-sync ["name.space.1" "name.space.2"]` in the project.clj of each.
 * lein [options] sync "project-1,project-2" "name.space.1,name.space.2"
 
 Options:
-   + --notest :  Synchronize shared code base without executing tests on target projects.
-   + --reset  :  Reset all uncommitted changes in all target projects.
-
+   + --notest  :  Synchronize shared code base without executing tests on target projects.
+   + --reset   :  Reset all uncommitted changes in all target projects.
+   + --show    :  Show changes on target projects
+   + --commit  :  Commit change on target projects
+   + --pull    :  pull rebase on target projects
+   + --status  :  check status on target projects
+   + --push    :  push on target projects
 
 ## Example
 In order to synchronize namespaces between projects, run in the current source project:
